@@ -11,7 +11,7 @@ USB mikrofonla alınan ortam sesini T3 Gemstone O1 üzerinde sınıflandıran, i
 | Pencere başına süre | **27 ms**; sinir ağının 161 düğümünün tamamı C7x/MMA'da |
 | Kesintisiz negatif akış, 39 dakika | Saatte 23 yanlış alarm (zor negatifler bilerek fazla), gündelik seslerde saatte 9 |
 | Kablosuz mikrofonla canlı deneme | 10 dakika kesintisiz, pencere başına 28 ms; hoparlörden çalınan drone sesinde alarm |
-| Demo videosu | Bekleniyor |
+| Demo videosu | [YouTube](https://youtu.be/7eFiA2c9zL8): O1, kablosuz mikrofon ve canlı panel, tek çekim |
 
 Ayrıntılar [ölçüm günlüğünde](docs/olcum.md) ve [20 Aralık kart çıktılarında](docs/kart_olcumu_20261220/README.md).
 
@@ -217,7 +217,9 @@ Her sürüm kendi kalibrasyonla seçilmiş ayarıyla, 412 kliplik pakette (sız�
 
 ## Demo videosu
 
-Çekim ve YouTube adresi bekleniyor. Canlı O1, USB mikrofon ve ekran aynı karede gösterilecek. Hoparlörden kayıt oynatılırsa bu durum açıkça söylenecek.
+https://youtu.be/7eFiA2c9zL8
+
+T3 Gemstone O1 üzerinde kablosuz mikrofonla tek çekim, kurgusuz canlı çalışma. Sesler hoparlörden çalındı.
 
 ## Bu yarışmadaki katkı
 
