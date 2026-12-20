@@ -248,7 +248,7 @@ Bütün sayılar kartta üretilen çıktı dosyalarından alındı. Son kontrol 
 
 ## Takım ve lisans
 
-- **Takım** KnowlEdge
+- **Takım** EdgeAIProMax (T3 başvuru sistemindeki kayıt adı). Proje adı ve takım klasörü: KnowlEdge, `takimlar/knowledge`.
 - **Takım Kaptanı** [yunuseozcelik](https://github.com/yunuseozcelik)
 - **Üyeler** [yunuseozcelik](https://github.com/yunuseozcelik), [RdvnUmt](https://github.com/RdvnUmt)
 - **Danışman** Yok
